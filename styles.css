@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+}
+
+img {
+    width: 300px;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+}
+
+#balao {
+    position: relative;
+    left: 60%;
+}
+
+
+
